@@ -1,0 +1,7 @@
+D:\Практика МДК Огурцов\practica_struct_vs_class_enum_nullable\bin\Debug\practica_struct_vs_class_enum_nullable.exe.config
+D:\Практика МДК Огурцов\practica_struct_vs_class_enum_nullable\bin\Debug\practica_struct_vs_class_enum_nullable.exe
+D:\Практика МДК Огурцов\practica_struct_vs_class_enum_nullable\bin\Debug\practica_struct_vs_class_enum_nullable.pdb
+D:\Практика МДК Огурцов\practica_struct_vs_class_enum_nullable\obj\Debug\practica_struct_vs_class_enum_nullable.csproj.AssemblyReference.cache
+D:\Практика МДК Огурцов\practica_struct_vs_class_enum_nullable\obj\Debug\practica_struct_vs_class_enum_nullable.csproj.CoreCompileInputs.cache
+D:\Практика МДК Огурцов\practica_struct_vs_class_enum_nullable\obj\Debug\practica_struct_vs_class_enum_nullable.exe
+D:\Практика МДК Огурцов\practica_struct_vs_class_enum_nullable\obj\Debug\practica_struct_vs_class_enum_nullable.pdb
